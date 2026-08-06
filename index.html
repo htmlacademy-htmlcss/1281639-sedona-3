@@ -1,12 +1,513 @@
 <!DOCTYPE html>
+
 <html lang="ru">
+
   <head>
+
     <meta charset="utf-8">
     <title>HTML Academy: Седона</title>
+    <link rel="shortcut icon" href="./favicon.ico" sizes="32x32" type="image/x-icon">
+    <link rel="stylesheet" href="./styles/styles.css">
+
   </head>
+
   <body>
 
-    <p>Репозиторий создан для обучения на профессиональном онлайн‑курсе «<a href="https://htmlacademy.ru/intensive/htmlcss">HTML и CSS. Профессиональная вёрстка сайтов</a>».</p>
+    <div class="page-container">
+
+      <header class="page-header" data-test="header">
+        <!-- Шапка сайта -->
+
+        <a class="logo logo__header" href="./index.html">
+
+          <img class="logo__images" src="./images/decorative/sedona-logo.svg"
+            width="140" height="70" alt="Логотип Седоны">
+
+        </a>
+
+        <nav class="navigation-menu">
+
+          <ul class="navigation-menu-list">
+
+            <li class="navigation-menu-item">
+
+              <a class="navigation-menu-link navigation-menu-link__active
+                title title__smaller" href="#">
+                Главная
+              </a>
+
+            </li>
+
+            <li class="navigation-menu-item">
+
+              <a class="navigation-menu-link title title__smaller" href="#">
+                О Седоне
+              </a>
+
+            </li>
+
+            <li class="navigation-menu-item">
+
+              <a class="navigation-menu-link title title__smaller"
+                href="./catalog.html">
+                Гостиницы
+              </a>
+
+            </li>
+
+          </ul>
+
+        </nav>
+
+        <ul class="user-menu-list">
+
+          <li class="user-menu-item">
+
+            <a class="user-menu-link user-menu-link__search" href="#">
+              <span class="visually-hidden">Поиск</span>
+            </a>
+
+          </li>
+
+          <li class="user-menu-item">
+
+            <a class="user-menu-link user-menu-link__favorites" href="#">
+              <span class="visually-hidden">Избранное</span>
+              <span class="favorite-count">12</span>
+            </a>
+
+          </li>
+
+        </ul>
+
+        <a class="button button__user-menu" href="#">
+          ХОЧУ СЮДА!
+        </a>
+
+      </header>
+
+      <main class="main" data-test="main">
+        <!-- Основное содержимое страницы -->
+
+        <section class="hero" data-test="hero">
+
+          <h1 class="visually-hidden">
+            Сайт города Седона
+          </h1>
+
+          <img class="hero-img" src="./images/decorative/welcome.svg"
+            width="458" height="352" alt="Welcome to the gorgeous Sedona,
+            because the Grand Canyon sucks!">
+
+        </section>
+
+        <section class="advantages" data-test="advantages">
+
+          <header class="advantages-header">
+
+            <h2 class="title title__medium advantages-header-title">
+              Седона — небольшой городок в Аризоне, заслуживающий большего!
+            </h2>
+
+            <p class="text text__secondary">
+              Рассмотрим причины, по которым Седона круче, чем Гранд-Каньон!
+            </p>
+
+          </header>
+
+          <ul class="advantages-list">
+
+            <li class="advantages-item advantages-item__with-picture-right">
+
+              <div class="advantages-item-text">
+
+                <h3 class="title title__small text__on-bg advantages-item-title
+                  advantages-item-title__on-bg">
+                  Настоящий городок
+                </h3>
+
+                <p class="text text__small text__on-bg">
+                  Седона — не аттракцион для туристов, там течёт своя жизнь
+                </p>
+
+              </div>
+
+              <img class="advantages-photo" src="./images/photo-1.jpg"
+                width="800" height="385" alt="Части улицы Седоны">
+
+            </li>
+
+            <li class="advantages-item">
+
+              <div class="advantages-item-text">
+
+                <h3 class="title title__small advantages-item-title">
+                  Небольшая площадь
+                </h3>
+
+                <p class="text text__small">
+                  Все достопримечательности находятся очень близко
+                </p>
+
+              </div>
+
+            </li>
+
+            <li class="advantages-item">
+
+              <div class="advantages-item-text">
+
+                <h3 class="title title__small advantages-item-title">
+                  Красивая дорога
+                </h3>
+
+                <p class="text text__small">
+                  Ехать в Седону из Лас-Вегаса совсем не скучно!
+                </p>
+
+              </div>
+
+            </li>
+
+            <li class="advantages-item">
+
+              <div class="advantages-item-text">
+
+                <h3 class="title title__small advantages-item-title">
+                  Мало туристов
+                </h3>
+
+                <p class="text text__small">
+                  Большинство едет в Гранд Каньон и толпится там
+                </p>
+
+              </div>
+
+            </li>
+
+            <li class="advantages-item advantages-item__with-picture-left">
+
+              <div class="advantages-item-text">
+
+                <h3 class="title title__small text__on-bg advantages-item-title
+                  advantages-item-title__on-bg">
+                  Там есть<br>мост дьявола
+                </h3>
+
+                <p class="text text__small text__on-bg">
+                  Да, по нему можно пройти! Если вы осмелитесь, разумеется
+                </p>
+
+              </div>
+
+              <img class="advantages-photo" src="./images/photo-2.jpg"
+                width="800" height="385" alt="Большая природная каменная врка">
+
+            </li>
+
+          </ul>
+
+        </section>
+
+        <section class="service" data-test="service">
+
+          <header class="service-header">
+
+            <h2 class="title title__medium service-header-title">
+              Приезжайте в Седону отдохнуть в комфорте и уюте!
+            </h2>
+
+            <p class="text text__secondary">
+              Опытный персонал и качественное обслуживание!
+            </p>
+
+          </header>
+
+          <ul class="service-list">
+
+            <li class="service-item service-item__home">
+
+              <h3 class="title title__small service-item-title">
+                Жильё
+              </h3>
+
+              <p class="text text__small text__secondary">
+                Рекомендуем пожить<br>в настоящем мотеле,<br>всё как в кино!
+              </p>
+
+            </li>
+
+            <li class="service-item service-item__food">
+
+              <h3 class="title title__small service-item-title">
+                Еда
+              </h3>
+
+              <p class="text text__small text__secondary">
+                Всегда заказывайте<br>топовый фирменный бургер, вы не разочаруетесь!
+              </p>
+
+            </li>
+
+            <li class="service-item service-item__souvenir">
+
+              <h3 class="title title__small service-item-title">
+                Сувениры
+              </h3>
+
+              <p class="text text__small text__secondary">
+                Не только китайского,<br>но и настоящего местного производства!
+              </p>
+
+            </li>
+
+          </ul>
+
+        </section>
+
+        <section class="search" data-test="search">
+
+          <h2 class="visually-hidden">
+            Поиск гостинницы
+          </h2>
+
+          <p class="title title__medium search-title">
+            Заинтересовались?
+          </p>
+
+          <p class="text text__secondary search-text">
+            Укажите предполагаемые даты поездки,<br>и мы покажем вам
+            лучшие предложения гостиниц в Седоне
+          </p>
+
+          <button class="button button__big-text button__search" type="button"
+            onclick="document.getElementById('search-hotel').showModal()">
+            Поиск гостиницы в Седоне
+          </button>
+
+        </section>
+
+        <section class="subscribe subscribe__main" data-test="subscribe">
+
+          <h2 class="title title__medium text__on-bg subscribe-title">
+            Подпишитесь на рассылку
+          </h2>
+
+          <p class="text text__on-bg subscribe-text">
+            Только полезная информация и никакого спама,<br>
+            честное бойскаутское!
+          </p>
+
+          <form class="subscription-form" action="https://echo.htmlacademy.ru/"
+            method="post">
+
+            <label class="visually-hidden" for="subscriptions-email">
+              Email
+            </label>
+
+            <input class="input input__subscriptions" type="email"
+              name="subscriptions-email" id="subscriptions-email" placeholder="Ваш e-mail"
+              required>
+
+            <button class="button button__big-text button__secondary
+              button__subscribe" type="submit">
+              Подписаться
+            </button>
+
+          </form>
+
+        </section>
+
+      </main>
+
+      <footer class="page-footer" data-test="footer">
+        <!-- подвал сайта -->
+
+        <ul class="social-list">
+
+          <li class="social-item">
+
+            <a class="social-link social-link__vk" href="https://vk.com/htmlacademy">
+              <span class="visually-hidden">Ссылка на страницу в ВК</span>
+            </a>
+
+          </li>
+
+          <li class="social-item">
+
+            <a class="social-link social-link__tg" href="https://t.me/htmlacademy">
+              <span class="visually-hidden">Ссылка на группу в Telegram</span>
+            </a>
+
+          </li>
+
+          <li class="social-item">
+
+            <a class="social-link social-link__youtube"
+              href="https://www.youtube.com/user/htmlacademyru">
+              <span class="visually-hidden">Ссылка на канал в YouTube</span>
+            </a>
+
+          </li>
+
+        </ul>
+
+        <a class="phone-link text text__phone" href="tel:+78128121212">
+          +7 (812) 812-12-12
+        </a>
+
+        <a class="logo logo__html-academy"
+          href="https://htmlacademy.ru/intensive/htmlcss">
+          <span class="visually-hidden">Ссылка на курс HtmlAcademy</span>
+        </a>
+
+      </footer>
+
+      <dialog class="modal" id="search-hotel">
+        <!-- модальное окно -->
+
+        <button class="close-modal" type="button"
+          onclick="document.getElementById('search-hotel').close()">
+          <span class="visually-hidden">
+            Закрыть
+          </span>
+        </button>
+
+        <section class="modal-content">
+
+          <h2 class="title title__medium search-form-title">
+            Поиск гостиницы в Седоне
+          </h2>
+
+          <form class="search-hotel-form" action="https://echo.htmlacademy.ru/"
+              method="post">
+
+            <p class="title title__smaller text__arrival-date">
+              Дата заезда:
+            </p>
+
+            <label class="label-date" for="arrival-date">
+              <input class="input input__date" type="text" id="arrival-date"
+                name="arrival-date" placeholder="Введите дату"
+                value="27 апреля 2020" required>
+            </label>
+
+            <p class="text text__smaller text__error
+              text__modal-date-arrival">
+              Мы не можем отправить вас в прошлое.
+            </p>
+
+            <p class="title title__smaller text__departure-date">
+              Дата выезда:
+            </p>
+
+            <label class="label-date label-date__departure" for="departure-date">
+              <input class="input input__date" type="text" id="departure-date"
+                name="departure-date" placeholder="Введите дату"
+                value="1 сентября 2023" required>
+            </label>
+
+            <p class="text text__smaller text__modal-date-departure">
+              На эти даты есть свободные номера. Пока есть.
+            </p>
+
+            <div class="persons">
+
+              <div class="person-count person-count__adults">
+
+                <p class="title title__smaller person-definition">
+                  Взрослые:
+                </p>
+
+                <div class="count-wrapper">
+
+                  <button class="button-count button-count-plus" type="button"
+                    name="burron-count-plus-adults">
+                    <span class="visually-hidden">
+                      Кнопка плюс
+                    </span>
+                  </button>
+
+                  <label class="label-count" for="adults">
+                    <input class="input input__count" type="number"
+                      id="adults" name="adults" value="2" required>
+                  </label>
+
+                  <button class="button-count button-count-minus" type="button"
+                    name="burron-count-minus-adults">
+                    <span class="visually-hidden">
+                      Кнопка минус
+                    </span>
+                  </button>
+
+                </div>
+
+              </div>
+
+              <div class="person-count person-count__children">
+
+                <div class="text-children-wrapper">
+
+                  <p class="title title__smaller person-definition">
+                    Дети:
+                  </p>
+
+                  <button class="button-info" type="button">
+
+                    <span class="visually-hidden">
+                      Подсказка о количестве детей
+                    </span>
+
+                    <span class="text text__on-bg text__tooltip">
+                    Укажите количество детей, которые будут с вами,
+                    возраст которых от 6 до 18 лет. Дети до 6 лет
+                    размещаются бесплатно.
+                  </span>
+
+                  </button>
+
+                </div>
+
+                <div class="count-wrapper">
+
+                  <button class="button-count button-count-plus" type="button"
+                    name="burron-count-plus-children">
+                    <span class="visually-hidden">
+                      Кнопка плюс
+                    </span>
+                  </button>
+
+                  <label class="label-count" for="children">
+                    <input class="input input__count" type="number"
+                      id="children" name="children" value="2" required>
+                  </label>
+
+                  <button class="button-count button-count-minus" type="button"
+                    name="burron-count-minus-children">
+                    <span class="visually-hidden">
+                      Кнопка минус
+                    </span>
+                  </button>
+
+                </div>
+
+              </div>
+
+            </div>
+
+            <button class="button button__secondary button__search-modal"
+              type="submit">
+              Найти
+            </button>
+
+          </form>
+
+        </section>
+
+      </dialog>
+
+    </div>
 
   </body>
+
 </html>
